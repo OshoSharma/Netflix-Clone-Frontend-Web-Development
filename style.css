@@ -1,0 +1,286 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url(background.jpg);
+  background-repeat: no-repeat;
+  background-size: 135%;
+  background-size: ;
+  color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  position: absolute;
+  width: 100%;
+  z-index: 10;
+}
+
+.solid-bg {
+  background: #000;
+  position: static;
+}
+
+.logo img {
+  width: 120px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.header-buttons .sign-in {
+  background: #e50914;
+  padding: 8px 15px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.header-buttons .sign-in:hover {
+  background: #f40612;
+}
+
+.language {
+  background: rgba(0,0,0,0.6);
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  background: url('images/hero-bg.jpg') center center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-overlay {
+  text-align: center;
+  background: rgba(0,0,0,0.5);
+  padding: 50px;
+  border-radius: 8px;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-overlay h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-input {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.hero-input input {
+  padding: 12px;
+  width: 300px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.hero-input button {
+  padding: 12px 20px;
+  background: #e50914;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.hero-input button:hover {
+  background: #f40612;
+}
+
+/* Features */
+.features {
+  padding: 50px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.feature.reverse {
+  flex-direction: row-reverse;
+}
+
+.feature-text {
+  width: 50%;
+}
+
+.feature-text h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.feature-text p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.feature-img img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+/* Movie Grid */
+.movies {
+  padding: 40px 50px;
+}
+
+.movies h2 {
+  margin-bottom: 20px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 6px;
+  transition: transform 0.3s;
+}
+
+.movie-card img:hover {
+  transform: scale(1.05);
+}
+
+/* Login & Signup */
+.login-container,
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-form,
+.signup-form {
+  background: rgba(0,0,0,0.75);
+  padding: 40px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+}
+
+.login-form h1,
+.signup-form h1 {
+  margin-bottom: 20px;
+}
+
+.login-form input,
+.signup-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 4px;
+}
+
+.login-form button,
+.signup-form button {
+  width: 100%;
+  padding: 12px;
+  background: #e50914;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-form button:hover,
+.signup-form button:hover {
+  background: #f40612;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+.signup-text,
+.login-text {
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+/* Footer */
+.footer {
+  background: #141414;
+  text-align: center;
+  padding: 30px;
+  color: #757575;
+}
+
+.footer-links {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #757575;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-overlay h1 {
+    font-size: 2rem;
+  }
+  .hero-input {
+    flex-direction: column;
+  }
+  .feature {
+    flex-direction: column;
+    text-align: center;
+  }
+  .feature.reverse {
+    flex-direction: column;
+  }
+  .feature-img img {
+    width: 80%;
+    margin-top: 20px;
+  }
+}
